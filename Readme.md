@@ -41,3 +41,4 @@ that can be added directly to **Apple Wallet** and **Google Wallet** without tec
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-adrienvillermois-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adrienvillermois/)
 [![Twitch](https://img.shields.io/badge/Twitch-adrienadv-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/adrienadv)
+[![X](https://img.shields.io/badge/X-@adrienadv-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/adrienadv)
